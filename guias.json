@@ -1,0 +1,56 @@
+[
+  {
+    "id":"acceso-cuenta","title":"No puedo entrar en mi cuenta","category":"Cuenta y acceso","summary":"Recuperar el acceso mediante el proceso oficial del servicio.",
+    "questions":["¿Qué mensaje aparece exactamente?","¿Desde cuándo sucede y en qué dispositivo?","¿Puedes acceder al correo de recuperación, sin compartir su contraseña?"],
+    "steps":["Confirma que estás en la web o aplicación oficial del servicio y que has escrito correctamente el usuario.","Comprueba Bloq Mayús y el idioma del teclado si aparece un error de contraseña.","Utiliza la opción oficial de recuperación de contraseña. El propio usuario debe abrir el enlace y establecer la nueva contraseña.","Si no llega el mensaje, revisa spam, espera unos minutos y comprueba que la dirección de recuperación es la correcta.","Si hay verificación en dos pasos, utiliza las alternativas oficiales configuradas en la cuenta. Nunca pidas la contraseña ni los códigos al usuario."],
+    "verify":"El usuario inicia sesión y confirma que puede acceder a la función que necesitaba.",
+    "escalate":"Escala al canal oficial de cuentas si no tiene acceso a los medios de recuperación, la cuenta está bloqueada o hay indicios de acceso no autorizado. No intentes eludir la verificación.",
+    "response":"Hola, [nombre]. Vamos a revisar el acceso. ¿Puedes indicarme el mensaje que aparece? No necesito tu contraseña ni códigos. Te acompañaré en el proceso oficial de recuperación.",
+    "source":"https://support.microsoft.com/account-billing/reset-a-forgotten-microsoft-account-password-eff4f067-5042-c1a3-fe72-b04d60556c37"
+  },
+  {
+    "id":"conexion-internet","title":"La conexión a internet falla","category":"Conectividad","summary":"Distinguir si el problema está en el equipo, la red o el servicio.",
+    "questions":["¿Falla una aplicación o todas las páginas?","¿Otros dispositivos conectados a la misma red tienen acceso?","¿Usas wifi, cable o una conexión de empresa?"],
+    "steps":["Comprueba si el equipo tiene activado el modo avión y si está conectado a la red esperada.","Prueba otra página conocida y otra aplicación para comprobar el alcance del problema.","Si usas wifi, acércate al punto de acceso y comprueba si otros dispositivos tienen el mismo fallo.","Si usas cable, comprueba que está bien conectado y que no presenta daños visibles.","Guarda el trabajo y reinicia el equipo si las comprobaciones anteriores no resuelven el problema.","Solo con autorización y si se trata de tu router doméstico, reinícialo siguiendo las indicaciones del proveedor. En una red de empresa, consulta antes con el responsable."],
+    "verify":"Abren varias páginas y se mantiene la conexión durante la tarea que fallaba.",
+    "escalate":"Si varios equipos fallan, comunica el alcance al responsable de red o al proveedor. Si solo falla uno, adjunta sistema operativo, tipo de conexión, hora y pruebas realizadas. No desactives protecciones para probar.",
+    "response":"Hola, [nombre]. Para localizar la causa, ¿ocurre en todas las páginas o solo en una aplicación? ¿Otro dispositivo conectado a la misma red funciona? Con esas dos comprobaciones decidiremos el siguiente paso.",
+    "source":"https://support.microsoft.com/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c"
+  },
+  {
+    "id":"correo-no-llega","title":"No recibo un correo esperado","category":"Correo electrónico","summary":"Revisar búsqueda, filtros y entrega sin pedir información de acceso.",
+    "questions":["¿Qué servicio de correo utilizas?","¿Faltan todos los mensajes o uno de un remitente concreto?","¿Cuándo se envió y se confirmó la dirección de destino?"],
+    "steps":["Busca el remitente o una parte del asunto en todas las carpetas, incluidas spam y papelera.","Confirma con el remitente la dirección de destino y la hora aproximada del envío.","Comprueba si hay filtros, reglas o remitentes bloqueados que desvíen los mensajes.","Revisa si el buzón o el almacenamiento de la cuenta están llenos.","Si es posible, prueba el correo desde la web oficial para distinguir un fallo de la cuenta de uno de la aplicación.","Pide al remitente que revise si recibió un aviso de entrega fallida. Antes de reenviar, confirma que no se trate de un envío duplicado importante."],
+    "verify":"Llega un mensaje de prueba y se localiza el mensaje esperado o se identifica su causa de rechazo.",
+    "escalate":"Escala con horas, direcciones de ejemplo anonimizadas y el código de error de entrega. No adjuntes contraseñas ni el contenido privado del correo.",
+    "response":"Hola, [nombre]. Revisaremos si el mensaje se ha filtrado o si hay un problema de entrega. Comprueba primero spam y busca el remitente en todas las carpetas. ¿También faltan otros correos?",
+    "source":"https://support.google.com/mail/answer/7015314?hl=es"
+  },
+  {
+    "id":"impresora","title":"La impresora no imprime","category":"Dispositivos","summary":"Comprobar conexión, selección y cola de impresión.",
+    "questions":["¿Aparece un mensaje en la impresora o en el ordenador?","¿Está conectada por USB, wifi o red de empresa?","¿El problema afecta a un archivo o a todas las impresiones?"],
+    "steps":["Comprueba encendido, papel, consumibles y mensajes visibles en el dispositivo.","Confirma que has seleccionado la impresora correcta y que no has enviado el trabajo a una impresora virtual de PDF.","Revisa el cable o la conexión a la red. Una impresora wifi y el equipo deben poder comunicarse en la misma red autorizada.","Abre la cola de impresión y comprueba si el trabajo está en pausa o hay un error.","Si un trabajo propio está bloqueado, pide permiso para cancelarlo y enviarlo una sola vez de nuevo. No borres trabajos de otros usuarios.","Prueba con un documento sencillo. Para controladores o instalación, utiliza el sitio oficial del fabricante y solicita ayuda al administrador si requiere permisos."],
+    "verify":"Se imprime una página de prueba o el documento sencillo, sin duplicados en la cola.",
+    "escalate":"Escala si la impresora es compartida y falla a varias personas, hay un error de hardware o se necesitan permisos de administrador. Incluye modelo, conexión y mensaje exacto.",
+    "response":"Hola, [nombre]. Vamos a comprobar la impresora seleccionada y el estado de la cola. ¿Qué mensaje aparece y cómo está conectada? Antes de cancelar cualquier trabajo te pediré confirmación.",
+    "source":"https://support.microsoft.com/windows/fix-printer-connection-and-printing-problems-in-windows-fb830bff-7702-6349-33cd-9443fe987f73"
+  },
+  {
+    "id":"equipo-lento","title":"El equipo funciona lento","category":"Rendimiento","summary":"Recoger contexto y realizar comprobaciones sencillas sin arriesgar archivos.",
+    "questions":["¿La lentitud es continua o aparece al abrir una aplicación?","¿Desde cuándo ocurre y hubo algún cambio reciente?","¿Hay mensajes de falta de espacio, actualizaciones o actividad de seguridad?"],
+    "steps":["Pide al usuario que guarde su trabajo y cierre las aplicaciones que ya no necesita.","En Windows, abre el Administrador de tareas con Ctrl + Mayús + Esc y observa el uso de CPU, memoria y disco. No finalices procesos que no conozcas.","Comprueba el espacio disponible. No elimines documentos del usuario ni carpetas del sistema.","Reinicia el equipo después de guardar y comprueba si la lentitud persiste.","Revisa actualizaciones y la protección de seguridad desde las herramientas oficiales del sistema.","Registra qué aplicación consume recursos, cuándo ocurre y cómo cambia después de las comprobaciones."],
+    "verify":"La tarea habitual mejora tras reiniciar o se identifica una aplicación o recurso que explica la lentitud.",
+    "escalate":"Escala ante errores de disco, bloqueos repetidos, alertas de seguridad o consumo anormal persistente. No prometas que borrar archivos o instalar un optimizador resolverá el problema.",
+    "response":"Hola, [nombre]. Para revisar la lentitud, primero guarda el trabajo. ¿Sucede con todo el equipo o con una aplicación concreta? Vamos a comprobar el uso de recursos sin eliminar tus archivos.",
+    "source":"https://support.microsoft.com/windows/tips-to-improve-pc-performance-in-windows-b3b3ef5b-5953-fb6a-2528-4bbed82fba96"
+  },
+  {
+    "id":"aplicacion-no-abre","title":"Una aplicación no se abre","category":"Software","summary":"Documentar el error y probar acciones reversibles antes de escalar.",
+    "questions":["¿Qué aplicación y versión utilizas?","¿Qué mensaje aparece y desde cuándo?","¿Funcionaba antes y ha habido actualizaciones o cambios recientes?"],
+    "steps":["Anota el mensaje exacto. Si se necesita una captura, oculta la información personal antes de compartirla.","Comprueba si el fallo afecta solo a esa aplicación o a varias.","Guarda el trabajo de otras aplicaciones y reinicia el equipo una vez.","Comprueba si el fabricante publica una actualización o un aviso de incidencia en sus canales oficiales.","Si existe una opción de reparación del sistema o del fabricante, revisa qué cambia y confirma con el usuario antes de aplicarla.","No desinstales ni borres datos de la aplicación sin comprobar cómo se conservan los documentos y obtener autorización."],
+    "verify":"La aplicación abre y permite realizar la acción que fallaba, o queda registrado un error reproducible con sus pasos.",
+    "escalate":"Escala al administrador o al soporte del fabricante si requiere permisos, reparación avanzada o afecta a varias personas. Adjunta versión, error, pasos para reproducir y pruebas realizadas.",
+    "response":"Hola, [nombre]. ¿Puedes copiar el mensaje de error y decirme la versión de la aplicación? Primero probaremos acciones sencillas; no vamos a desinstalarla ni borrar datos sin revisarlo contigo.",
+    "source":"https://support.microsoft.com/windows/repair-apps-and-programs-in-windows-e90eefe4-d0a2-7c1b-dd59-949a9030f317"
+  }
+]
